@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relíquia TCG — Cartas raras de Pokémon e Yu-Gi-Oh!</title>
+    <link rel="stylesheet" href="css/estilo.css" />
+  </head>
+  <body>
+    <header class="topo">
+      <a class="marca" href="index.html"><img src="./assets/logo.svg" alt="Relíquia TCG" /></a>
+      <a class="botao botao-contorno" href="admin.html">Área do administrador</a>
+    </header>
+
+    <main>
+      <section class="destaque">
+        <h1>Boas Vindas Colecionadores</h1>
+        <h2>Aqui você encontra todos os tipos de cartas raras de comunidade para comunidade</h1>
+        <p>Escolha por jogo, raridade e condição. Cada carta é conferida antes do envio.</p>
+      </section>
+
+      <section class="conteudo">
+        <div class="filtros" id="filtros" hidden>
+          <input type="search" id="busca" placeholder="Buscar por nome ou coleção..." aria-label="Buscar cartas" />
+          <select id="filtro-jogo" aria-label="Filtrar por jogo">
+            <option value="">Todos os jogos</option>
+            <option value="Pokémon">Pokémon</option>
+            <option value="Yu-Gi-Oh!">Yu-Gi-Oh!</option>
+          </select>
+        </div>
+        <p id="aviso" class="aviso">Carregando cartas...</p>
+        <div id="lista-produtos" class="grade"></div>
+      </section>
+    </main>
+
+    <footer class="rodape">Relíquia TCG</footer>
+    <template id="modelo-produto">
+      <article class="produto">
+        <img class="produto-foto" alt="" />
+        <div class="produto-corpo">
+          <div class="produto-meta">
+            <span class="chip chip-jogo"></span>
+            <span class="chip chip-raridade"></span>
+          </div>
+          <h3 class="produto-nome"></h3>
+          <p class="produto-colecao"></p>
+          <p class="produto-descricao"></p>
+          <div class="produto-meta">
+            <span class="chip chip-condicao"></span>
+            <span class="chip chip-idioma"></span>
+            <span class="chip chip-edicao" hidden></span>
+          </div>
+          <div class="produto-rodape">
+            <span class="preco"></span>
+            <span class="etiqueta"></span>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>
